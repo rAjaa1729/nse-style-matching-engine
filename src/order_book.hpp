@@ -5,7 +5,7 @@
 #pragma once
 #include <cstdint>
 #include <functional>
-#include <iostream>
+#include <vector>
 #include <list>
 #include <map>
 #include <unordered_map>
@@ -36,7 +36,10 @@ public:
 
     void print() const;
 
+    std::vector<Trade> submit(Order order);
+
 private:
+    Trade tradeWithFront(Order& order, Level& level);
 
     std::map<int64_t, Level, std::greater<int64_t>> bids; // bids are sorted in descending order to keep highest first
     std::map<int64_t, Level> asks;
