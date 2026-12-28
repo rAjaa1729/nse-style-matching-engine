@@ -1,0 +1,5 @@
+# The compiled program: it can always be rebuilt, so git doesn't keep it
+engine
+*.o
+*.dSYM/
+.DS_Store
