@@ -3,3 +3,4 @@ engine
 *.o
 *.dSYM/
 .DS_Store
+engine_test
